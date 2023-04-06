@@ -1,6 +1,6 @@
 - [grammars-v4原生支持SQL](https://github.com/antlr/grammars-v4/tree/master/sql)
 - antlr4只需要g4语法文件的，可以生成各种语言的代码
-- [Run it online](http://lab.antlr.org/)
+- [antlr lab: Run it online](http://lab.antlr.org/)
 
 # Reference
 - [antlr4 简明教程](https://www.cntofu.com/book/115/readme.html)
