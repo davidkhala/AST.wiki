@@ -2,10 +2,6 @@
 - antlr4只需要g4语法文件的，可以生成各种语言的代码
 - [antlr lab: Run it online](http://lab.antlr.org/)
 
-# Limit
-- Unsupported list in Grammar v4 official repository
-  - BigQuery
-  - Teradata
 # SQL grammer
 ## library
 - [js lib](https://github.com/DTStack/dt-sql-parser)
